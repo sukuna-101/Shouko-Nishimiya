@@ -1,0 +1,6 @@
+{
+  "name": "Shouko — A Beleza do Silêncio",
+  "description": "Enciclopédia emocional e diário interativo dedicado à Shouko Nishimiya, de Koe no Katachi (A Voz do Silêncio).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
